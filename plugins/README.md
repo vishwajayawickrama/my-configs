@@ -7,7 +7,7 @@ Installable Codex plugins stored in this repository. The repo marketplace is def
 Add this repository as a local marketplace once:
 
 ```sh
-codex plugin marketplace add ~/Codes/my-configs
+codex plugin marketplace add ~/Codes/tools/my-configs
 ```
 
 Then install the connector documentation plugin:
@@ -36,7 +36,7 @@ global skill directory:
 
 ```sh
 mkdir -p ~/.gemini/antigravity-cli/skills
-ln -sfn ~/Codes/my-configs/plugins/generate-connector-example-docs/skills/generate-connector-example-docs \
+ln -sfn ~/Codes/tools/my-configs/plugins/generate-connector-example-docs/skills/generate-connector-example-docs \
   ~/.gemini/antigravity-cli/skills/generate-connector-example-docs
 ```
 

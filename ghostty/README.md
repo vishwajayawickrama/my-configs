@@ -7,9 +7,9 @@ pull` here updates your terminal with no re-copying.
 ## 1. Get the repo
 
 ```sh
-git clone https://github.com/vishwajayawickrama/my-configs.git ~/Codes/my-configs
+git clone https://github.com/vishwajayawickrama/my-configs.git ~/Codes/tools/my-configs
 # or, if already cloned:
-cd ~/Codes/my-configs && git pull
+cd ~/Codes/tools/my-configs && git pull
 ```
 
 ## 2. Symlink the config into place
@@ -26,7 +26,7 @@ macOS default location:
 
 ```sh
 mkdir -p ~/Library/Application\ Support/com.mitchellh.ghostty
-ln -sfn ~/Codes/my-configs/ghostty/config \
+ln -sfn ~/Codes/tools/my-configs/ghostty/config \
     ~/Library/Application\ Support/com.mitchellh.ghostty/config
 ```
 
@@ -34,7 +34,7 @@ XDG location:
 
 ```sh
 mkdir -p ~/.config/ghostty
-ln -sfn ~/Codes/my-configs/ghostty/config ~/.config/ghostty/config
+ln -sfn ~/Codes/tools/my-configs/ghostty/config ~/.config/ghostty/config
 ```
 
 (`-n` keeps an existing symlink from being followed into; `-f`
@@ -49,7 +49,7 @@ new Ghostty window.
 ## Updating
 
 ```sh
-cd ~/Codes/my-configs && git pull
+cd ~/Codes/tools/my-configs && git pull
 ```
 
 That's it — the symlink already points at the updated file.
