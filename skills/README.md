@@ -8,9 +8,9 @@ tool at once with no re-copying.
 ## 1. Get the repo
 
 ```sh
-git clone https://github.com/vishwajayawickrama/my-configs.git ~/Codes/my-configs
+git clone https://github.com/vishwajayawickrama/my-configs.git ~/Codes/tools/my-configs
 # or, if already cloned:
-cd ~/Codes/my-configs && git pull
+cd ~/Codes/tools/my-configs && git pull
 ```
 
 ## 2. Symlink into your agent's skills directory
@@ -28,7 +28,7 @@ want (or all of them) into the tool's skills root:
 Link a single skill:
 
 ```sh
-ln -s ~/Codes/my-configs/skills/beej-guide ~/.claude/skills/beej-guide
+ln -s ~/Codes/tools/my-configs/skills/beej-guide ~/.claude/skills/beej-guide
 ```
 
 Link **all** skills in this repo (repeat with the appropriate target
@@ -36,7 +36,7 @@ directory for each tool):
 
 ```sh
 mkdir -p ~/.claude/skills
-for s in ~/Codes/my-configs/skills/*/; do
+for s in ~/Codes/tools/my-configs/skills/*/; do
     ln -sfn "${s%/}" ~/.claude/skills/"$(basename "$s")"
 done
 ```
@@ -54,7 +54,7 @@ Claude Code).
 ## Updating
 
 ```sh
-cd ~/Codes/my-configs && git pull
+cd ~/Codes/tools/my-configs && git pull
 ```
 
 That's it — the symlinks already point at the updated files.

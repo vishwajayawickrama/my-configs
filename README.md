@@ -8,9 +8,9 @@ as HandBrake presets, are documented in their own directories.
 ## Get the repo
 
 ```sh
-git clone https://github.com/vishwajayawickrama/my-configs.git ~/Codes/my-configs
+git clone https://github.com/vishwajayawickrama/my-configs.git ~/Codes/tools/my-configs
 # or, if already cloned:
-cd ~/Codes/my-configs && git pull
+cd ~/Codes/tools/my-configs && git pull
 ```
 
 ## Install: symlink what you want
@@ -19,7 +19,7 @@ The general pattern is the same for everything in this repo — point a
 symlink from the location a tool reads at the file or directory here:
 
 ```sh
-ln -sfn ~/Codes/my-configs/<source> <destination-the-tool-reads>
+ln -sfn ~/Codes/tools/my-configs/<source> <destination-the-tool-reads>
 ```
 
 (`-s` makes it a symlink, `-f` replaces an existing link, and `-n`
@@ -39,7 +39,7 @@ destination paths, plus any reload/restart step:
 ## Updating
 
 ```sh
-cd ~/Codes/my-configs && git pull
+cd ~/Codes/tools/my-configs && git pull
 ```
 
 Symlinks already point at the updated files. For configurations installed
